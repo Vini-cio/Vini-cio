@@ -25,29 +25,11 @@
 - [GitWise](https://github.com/Vini-cio/GitWise): cliente Git visual, gratuito y open source (grafo de commits, rebase interactivo, Git Flow, PRs de GitHub/GitLab)
 - [claude-agent-viewer](https://github.com/Vini-cio/claude-agent-viewer): extensión de VS Code para ver en vivo agentes, subagentes y llamadas a herramientas de Claude Code
 
-## 📊 Estadísticas
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Vini-cio&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&locale=es" alt="GitHub Stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vini-cio&layout=compact&theme=tokyonight&hide_border=true&langs_count=6&locale=es" alt="Top Languages" />
-</p>
-
 ## 📈 Racha
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Vini-cio&theme=tokyonight&hide_border=true&locale=es" alt="GitHub Streak" />
 </p>
 
-## 🏆 Trofeos
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Vini-cio&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&column=7" alt="Trofeos" />
-</p>
-
-## 📉 Actividad
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Vini-cio&theme=tokyo-night&hide_border=true&area=true" alt="Gráfico de actividad" />
-</p>
-
 ## 📫 Contacto
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/antony-pineda-3740031b0/)
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vini16.av@gmail.com)
-
-📧 vini16.av@gmail.com
