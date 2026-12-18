@@ -1,690 +1,519 @@
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="es" data-theme="light">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta http-equiv="X-UA-Compatible" content="ie=edge">
-  <meta name="copyright" content="Antony Pineda, https://www.linkedin.com/in/antony-vinicio-pineda-apolo-3740031b0/">
-
-  <title>Antony Pineda</title>
-
-  <link rel="shortcut icon" type="image/x-icon" href="assets/favicon.ico">
-  <link rel="stylesheet" type="text/css" href="assets/css/themify-icons.css">
-  <link rel="stylesheet" type="text/css" href="assets/css/bootstrap.css">
-  <link rel="stylesheet" type="text/css" href="assets/vendor/animate/animate.css">
-  <link rel="stylesheet" type="text/css" href="assets/vendor/owl-carousel/owl.carousel.css">
-  <link rel="stylesheet" type="text/css" href="assets/vendor/perfect-scrollbar/css/perfect-scrollbar.css">
-  <link rel="stylesheet" type="text/css" href="assets/vendor/nice-select/css/nice-select.css">
-  <link rel="stylesheet" type="text/css" href="assets/vendor/fancybox/css/jquery.fancybox.min.css">
-  <link rel="stylesheet" type="text/css" href="assets/css/virtual.css">
-  <link rel="stylesheet" type="text/css" href="assets/css/minibar.virtual.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Antony Pineda · Desarrollador Odoo</title>
+  <meta name="description" content="Antony Pineda, desarrollador Odoo y consultor técnico-funcional en Elche (España). Módulos a medida, localización fiscal, facturación electrónica, servidores Odoo en producción y colaborador de la OCA.">
+  <meta name="author" content="Antony Pineda">
+  <meta name="theme-color" content="#5546d6">
+  <link rel="canonical" href="https://vini-cio.github.io/Vini-cio/">
+  <meta property="og:type" content="profile">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:title" content="Antony Pineda · Desarrollador Odoo">
+  <meta property="og:description" content="Desarrollador Odoo y consultor técnico-funcional. Proyectos open source, experiencia y contacto.">
+  <meta property="og:url" content="https://vini-cio.github.io/Vini-cio/">
+  <meta property="og:image" content="https://vini-cio.github.io/Vini-cio/assets/img/antony-pineda.jpg">
+  <link rel="icon" href="assets/favicon.ico">
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script>
+    // Aplica el tema antes de pintar para evitar un destello.
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem('theme'); } catch (e) {}
+      if (!t) t = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Antony Pineda",
+    "jobTitle": "Desarrollador Odoo · Consultor técnico-funcional",
+    "address": { "@type": "PostalAddress", "addressLocality": "Elche", "addressRegion": "Alicante", "addressCountry": "ES" },
+    "url": "https://vini-cio.github.io/Vini-cio/",
+    "sameAs": ["https://github.com/Vini-cio", "https://www.linkedin.com/in/antony-pineda-3740031b0/"]
+  }
+  </script>
 </head>
+<body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-github" viewBox="0 0 16 16"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm1 3.2V17h16V8.2l-8 5.3-8-5.3zM5.6 7l6.4 4.3L18.4 7H5.6z"/></symbol>
+    <symbol id="i-whatsapp" viewBox="0 0 24 24"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm0 18.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.26 8.26 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.55-3.7 8.24-8.23 8.24zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28z"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M14 3h7v7h-2V6.41l-9.29 9.3-1.42-1.42L17.59 5H14V3zM5 5h6v2H6v11h11v-5h2v6a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1z"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M11 3h2v9.17l3.59-3.58L18 10l-6 6-6-6 1.41-1.41L11 12.17V3zM4 18h16v2H4v-2z"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 1 7 7c0 5.25-7 13-7 13S5 14.25 5 9a7 7 0 0 1 7-7zm0 4.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5z"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><path d="M12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zM11 1h2v3h-2zM11 20h2v3h-2zM3.5 4.9l1.4-1.4 2.1 2.1-1.4 1.4zM17 18.4l1.4-1.4 2.1 2.1-1.4 1.4zM1 11h3v2H1zM20 11h3v2h-3zM3.5 19.1l2.1-2.1 1.4 1.4-2.1 2.1zM17 5.6l2.1-2.1 1.4 1.4-2.1 2.1z"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 6h18v2H3zM3 11h18v2H3zM3 16h18v2H3z"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><path d="M8.7 16.6 4.1 12l4.6-4.6L7.3 6l-6 6 6 6 1.4-1.4zm6.6 0 4.6-4.6-4.6-4.6L16.7 6l6 6-6 6-1.4-1.4z"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></symbol>
+  </svg>
 
-<body class="theme-blue">
+  <a class="skip" href="#contenido">Saltar al contenido</a>
 
-  <!-- Boton regresar al inicio -->
-  <div class="btn-back_to_top">
-    <span class="ti-arrow-up"></span>
-  </div>
-
-  <div class="topbar-nav fixed-top">
-    <div class="brand">
-      <img src="assets/favicon.ico" alt="" width="30" height="30">
+  <header class="header">
+    <div class="container">
+      <a class="brand" href="#inicio"><span class="brand-mark">AP</span> Antony Pineda</a>
+      <nav class="nav" id="menu" aria-label="Principal">
+        <a href="#sobre-mi">Sobre mí</a>
+        <a href="#proyectos">Proyectos</a>
+        <a href="#experiencia">Experiencia</a>
+        <a href="#habilidades">Habilidades</a>
+        <a href="#trabajos">Trabajos</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+      <button class="icon-btn theme-toggle" type="button" aria-label="Cambiar tema">
+        <svg class="icon sun"><use href="#i-sun"/></svg><svg class="icon moon"><use href="#i-moon"/></svg>
+      </button>
+      <button class="icon-btn menu-toggle" type="button" aria-label="Abrir menú" aria-controls="menu" aria-expanded="false">
+        <svg class="icon"><use href="#i-menu"/></svg>
+      </button>
     </div>
-    <h3 class="ml-1">Menu</h3>
-    <button class="btn-fab toggle-menu mr-3"><span class="ti-menu"></span></button>
-  </div>
+  </header>
 
-  <!-- Barra lateral -->
-  <div class="minibar">
-    <div class="header">
-      <div class="brand"></div>
-    </div>
-    <div class="content">
-      <ul class="main-menu">
-        <li class="menu-item active">
-          <a href="#home" class="menu-link">
-            <span class="icon ti-home"></span>
-            <span class="caption">Inicio</span>
-          </a>
-        </li>
-        <li class="menu-item">
-          <a href="#about" class="menu-link">
-            <span class="icon ti-user"></span>
-            <span class="caption">Sobre mi</span>
-          </a>
-        </li>
-        <li class="menu-item">
-          <a href="#portfolio" class="menu-link">
-            <span class="icon ti-briefcase"></span>
-            <span class="caption">Portafolio</span>
-          </a>
-        </li>
-        <li class="menu-item">
-          <a href="#contact" class="menu-link">
-            <span class="icon ti-location-pin"></span>
-            <span class="caption">Contactame</span>
-          </a>
-        </li>
-      </ul>
-    </div>
-  </div>
-
-  <!-- Main Wrapper -->
-  <div class="vg-main-wrapper">
-    <div class="vg-page page-home" id="home" style="background-image: url(assets/img/bg_image.png);">
-      <div class="caption wow zoomInUp">
-        <h1 class="fw-normal">Bienvenido</h1>
-        <h2 class="fw-medium fg-theme">Soy, Antony Pineda</h2>
-        <p class="tagline">Desarrollador Full Stack</p>
-      </div>
-    </div>
-
-    <!-- Sobre mi -->
-    <div class="vg-page page-about" id="about">
-      <!-- Perfil -->
-      <div class="container py-3">
-        <div class="row">
-          <div class="col-md-6">
-            <div class="img-place wow zoomIn">
-              <img src="assets/img/vinicio.png" alt="Foto Perfil">
-            </div>
+  <main id="contenido">
+    <!-- Inicio -->
+    <section class="hero" id="inicio">
+      <div class="container">
+        <div>
+          <span class="eyebrow">Colaborador de la OCA · Odoo 19</span>
+          <h1>Hola, soy <span>Antony Pineda</span></h1>
+          <p class="role">Desarrollador Odoo · Consultor técnico-funcional</p>
+          <p class="lead">
+            Desarrollo módulos a medida, localizaciones fiscales y facturación electrónica en Odoo,
+            y despliego y administro Odoo en producción, tanto en Odoo.sh como en servidores propios.
+            Llevo trabajando con Odoo desde 2019, de la versión 7 a la 19.
+          </p>
+          <div class="actions">
+            <a class="btn btn-primary" href="#proyectos">Ver proyectos</a>
+            <a class="btn" href="docs/AntonyPineda_CV.pdf" download="AntonyPineda_CV.pdf">
+              <svg class="icon"><use href="#i-download"/></svg> Descargar CV
+            </a>
           </div>
-          <div class="col-md-6">
-            <div class="caption wow fadeInRight">
-              <h2 class="fg-dark">Antony Pineda</h2>
-              <p class="fg-theme fw-medium">Desarrollador Full-Stack</p>
-              <p>Me caracterizo principalmente por mi rápido aprendizaje y adaptación a nuevas tecnologías</p>
-              <div class="contenedor">
-                <div class="div1">
-                  <ul class="theme-list">
-                    <li class="fg-dark"><b>Estado:</b> Soltero</li>
-                    <li class="fg-dark"><b>Edad:</b> 25</li>
-                    <li class="fg-dark"><b>Carnet de conducir:</b> Tipo B</li>
-                  </ul>
-                </div>
-                <div class="div2">
-                  <ul class="theme-list">
-                    <li class="fg-dark"><b>De:</b> Portovelo, EC</li>
-                    <li class="fg-dark"><b>Vivo en:</b> Cuenca, EC</li>
-                  </ul>
-                </div>
+          <ul class="socials">
+            <li><a href="https://github.com/Vini-cio" aria-label="GitHub" title="GitHub"><svg class="icon"><use href="#i-github"/></svg></a></li>
+            <li><a href="https://www.linkedin.com/in/antony-pineda-3740031b0/" aria-label="LinkedIn" title="LinkedIn"><svg class="icon"><use href="#i-linkedin"/></svg></a></li>
+            <li><a href="mailto:vini16.av@gmail.com" aria-label="Correo electrónico" title="Correo electrónico"><svg class="icon"><use href="#i-mail"/></svg></a></li>
+            <li><a href="https://wa.me/34611580351" aria-label="WhatsApp" title="WhatsApp"><svg class="icon"><use href="#i-whatsapp"/></svg></a></li>
+          </ul>
+        </div>
+        <div class="portrait">
+          <img src="assets/img/antony-pineda.jpg" alt="Foto de Antony Pineda" width="720" height="847">
+          <span class="location"><svg class="icon"><use href="#i-pin"/></svg> Elche, España</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats" aria-label="En cifras">
+      <div class="container">
+        <ul class="reveal">
+          <li><strong>+<span data-years-since="2019-03">7</span> años</strong><span>trabajando con Odoo</span></li>
+          <li><strong>Odoo 7 → 19</strong><span>versiones en las que he desarrollado</span></li>
+          <li><strong>OCA</strong><span>migrando l10n-spain a Odoo 19.0</span></li>
+          <li><strong>Multi-tenant</strong><span>plataforma Odoo 18 propia con clientes activos</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Sobre mí -->
+    <section class="section" id="sobre-mi">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="kicker">Sobre mí</span>
+          <h2>Código, contabilidad y servidores</h2>
+        </div>
+        <div class="about">
+          <div class="text reveal">
+            <p>
+              Soy <strong>desarrollador Odoo</strong> con experiencia técnico-funcional en
+              <strong>contabilidad y finanzas</strong>. He desarrollado la localización ecuatoriana en Odoo 18
+              (fiscal, facturación electrónica, nómina, contabilidad y manufactura) y ahora colaboro con la
+              <strong>OCA</strong> migrando módulos de la localización española a Odoo 19.0.
+            </p>
+            <p>
+              Con <strong>Luanvi Services</strong> diseño y opero una plataforma Odoo 18
+              <strong>multi-tenant</strong> en la que cada empresa cliente tiene su subdominio y su base de datos,
+              y desarrollo <strong>Nova POS</strong>, un punto de venta para restaurantes con pantalla de cocina en tiempo real.
+            </p>
+            <p>
+              También integro la <strong>IA en el flujo de desarrollo</strong>: diseñé el espacio de trabajo con IA
+              de un equipo de desarrollo (codificación, revisión de código y soporte) y publico herramientas
+              open source para trabajar con Claude Code y con Odoo.
+            </p>
+          </div>
+          <div class="card facts reveal">
+            <dl>
+              <div><dt>Edad</dt><dd data-age="1998-10-30">28 años</dd></div>
+              <div><dt>Estado civil</dt><dd>Soltero</dd></div>
+              <div><dt>Vivo en</dt><dd>Elche (Alicante), España</dd></div>
+              <div><dt>De</dt><dd>Portovelo, Ecuador</dd></div>
+              <div><dt>Formación</dt><dd>Tecnólogo en Análisis de Sistemas</dd></div>
+              <div><dt>Idiomas</dt><dd>Español nativo · Inglés A2</dd></div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Proyectos -->
+    <section class="section" id="proyectos">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="kicker">Proyectos</span>
+          <h2>Open source</h2>
+          <p>Proyectos públicos con código, documentación, tests y capturas reales. Los que tienen demo se pueden probar en el navegador.</p>
+        </div>
+
+        <div class="projects">
+          <article class="card project reveal">
+            <div class="shot"><img src="assets/img/proyectos/odoo-multitenant-stack.jpg" alt="Lista de tenants del stack Odoo multi-tenant" loading="lazy" width="1200" height="696"></div>
+            <div class="body">
+              <h3>odoo-multitenant-stack <span class="badge">Odoo 18</span></h3>
+              <p>Stack Odoo 18 multi-tenant listo para producción: cada cliente en su subdominio y con su base de datos, workers + gevent, backups verificados con retención, restauración con vuelta atrás, monitorización y CI con smoke test.</p>
+              <ul class="tags"><li class="tag">Odoo</li><li class="tag">Docker</li><li class="tag">Nginx</li><li class="tag">PostgreSQL</li><li class="tag">Bash</li></ul>
+              <div class="links">
+                <a class="btn btn-sm" href="https://github.com/Vini-cio/odoo-multitenant-stack"><svg class="icon"><use href="#i-github"/></svg> Código</a>
               </div>
-              <ul class="theme-list">
-                <li class="fg-dark"><b>Título:</b> Tecno. Análisis de Sistemas</li>
+            </div>
+          </article>
+
+          <article class="card project reveal">
+            <div class="shot"><img src="assets/img/proyectos/odoo-sentinel.jpg" alt="Alerta de odoo-sentinel en Telegram" loading="lazy" width="1200" height="1906"></div>
+            <div class="body">
+              <h3>odoo-sentinel <span class="badge">v0.2.0</span></h3>
+              <p>Health checks y alertas en Telegram para servidores Odoo propios: tenants, gevent, backups y PostgreSQL. Avisa cuando algo falla y cuando se recupera. Sin dependencias y con más de 100 tests.</p>
+              <ul class="tags"><li class="tag">Python</li><li class="tag">Telegram</li><li class="tag">PostgreSQL</li><li class="tag">systemd</li></ul>
+              <div class="links">
+                <a class="btn btn-sm" href="https://github.com/Vini-cio/odoo-sentinel"><svg class="icon"><use href="#i-github"/></svg> Código</a>
+                <a class="btn btn-sm" href="https://github.com/Vini-cio/odoo-sentinel/releases"><svg class="icon"><use href="#i-download"/></svg> Releases</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card project oca reveal">
+            <div class="shot">
+              <strong>OCA</strong>
+              <code>l10n-spain · 19.0</code>
+            </div>
+            <div class="body">
+              <h3>Localización española en la OCA</h3>
+              <p>Colaboro con la Odoo Community Association migrando módulos de la localización española a Odoo 19.0, siguiendo su proceso de revisión: tests, pre-commit y revisión por otros miembros de la comunidad.</p>
+              <ul class="pr-list">
+                <li><a href="https://github.com/OCA/l10n-spain/pull/5460">l10n_es_location_nuts</a> · zonas NUTS de España</li>
+                <li><a href="https://github.com/OCA/l10n-spain/pull/5461">l10n_es_aeat_mod390_vat_prorate</a> · prorrata de IVA en el modelo 390</li>
               </ul>
-              <!--
-              <a href="docs/AntonyPineda_CV.pdf" class="btn btn-theme btn-rounded"
-                download="AntonyPineda_CV.pdf">Descargar CV</a>
-              <a href="docs/AntonyPineda_English_CV.pdf" class="btn btn-theme btn-rounded"
-                download="AntonyPineda_English_CV.pdf">Download CV</a>
-              -->
+              <div class="links">
+                <a class="btn btn-sm" href="https://github.com/OCA/l10n-spain/pulls?q=is%3Apr+author%3AVini-cio"><svg class="icon"><use href="#i-external"/></svg> Mis PRs en la OCA</a>
+              </div>
             </div>
-          </div>
-        </div>
-      </div>
-      <!-- Fin perfil -->
+          </article>
 
-      <!-- Habilidades -->
-      <div class="container mt-5">
-        <h1 class="text-center fg-dark wow fadeInUp">Mis habilidades</h1>
-        <!-- BACK END - FRONT END -->
-        <div class="row py-3">
-          <div class="col-md-6">
-            <h4 class="wow fadeInUp">BACK END</h4>
-            <div class="progress-wrapper wow fadeInUp">
-              <span class="caption">JavaScript</span>
-              <div class="progress">
-                <div class="progress-bar" role="progressbar" style="width: 60%;" aria-valuenow="75" aria-valuemin="0"
-                  aria-valuemax="100">60%</div>
+          <article class="card project reveal">
+            <div class="shot"><img src="assets/img/proyectos/claude-agent-viewer.jpg" alt="Vista de oficina de Claude Agent Viewer con agentes trabajando" loading="lazy" width="1200" height="736"></div>
+            <div class="body">
+              <h3>Claude Agent Viewer <span class="badge">VS Code</span></h3>
+              <p>Extensión de VS Code que muestra en vivo, como robots animados, a los agentes y subagentes de Claude Code y sus llamadas a herramientas. Incluye herramientas para Odoo: servidor de desarrollo, tests, depuración y diagrama de la base de datos.</p>
+              <ul class="tags"><li class="tag">VS Code</li><li class="tag">JavaScript</li><li class="tag">Python</li><li class="tag">MCP</li></ul>
+              <div class="links">
+                <a class="btn btn-sm" href="https://github.com/Vini-cio/claude-agent-viewer"><svg class="icon"><use href="#i-github"/></svg> Código</a>
+                <a class="btn btn-sm" href="https://marketplace.visualstudio.com/items?itemName=vini-cio.claude-agent-viewer"><svg class="icon"><use href="#i-download"/></svg> Marketplace</a>
               </div>
             </div>
-            <div class="progress-wrapper wow fadeInUp">
-              <span class="caption">PHP</span>
-              <div class="progress">
-                <div class="progress-bar" role="progressbar" style="width: 70%;" aria-valuenow="75" aria-valuemin="0"
-                  aria-valuemax="100">70%</div>
-              </div>
-            </div>
-            <div class="progress-wrapper wow fadeInUp">
-              <span class="caption">Python</span>
-              <div class="progress">
-                <div class="progress-bar" role="progressbar" style="width: 100%;" aria-valuenow="75" aria-valuemin="0"
-                  aria-valuemax="100">100%</div>
-              </div>
-            </div>
-            <div class="progress-wrapper wow fadeInUp">
-              <span class="caption">Java</span>
-              <div class="progress">
-                <div class="progress-bar" role="progressbar" style="width: 80%;" aria-valuenow="75" aria-valuemin="0"
-                  aria-valuemax="100">80%</div>
-              </div>
-            </div>
-          </div>
-          <div class="col-md-6">
-            <h4 class="wow fadeInUp">FRONT END</h4>
-            <div class="progress-wrapper wow fadeInUp">
-              <span class="caption">HTML</span>
-              <div class="progress">
-                <div class="progress-bar" role="progressbar" style="width: 90%;" aria-valuenow="75" aria-valuemin="0"
-                  aria-valuemax="100">90%</div>
-              </div>
-            </div>
-            <div class="progress-wrapper wow fadeInUp">
-              <span class="caption">CSS</span>
-              <div class="progress">
-                <div class="progress-bar" role="progressbar" style="width: 80%;" aria-valuenow="75" aria-valuemin="0"
-                  aria-valuemax="100">80%</div>
-              </div>
-            </div>
-            <div class="progress-wrapper wow fadeInUp">
-              <span class="caption">ANGULAR</span>
-              <div class="progress">
-                <div class="progress-bar" role="progressbar" style="width: 70%;" aria-valuenow="75" aria-valuemin="0"
-                  aria-valuemax="100">70%</div>
-              </div>
-            </div>
-            <div class="progress-wrapper wow fadeInUp">
-              <span class="caption">BOOTSTRAP</span>
-              <div class="progress">
-                <div class="progress-bar" role="progressbar" style="width: 70%;" aria-valuenow="75" aria-valuemin="0"
-                  aria-valuemax="100">70%</div>
-              </div>
-            </div>
-          </div>
-        </div>
-        <!-- FIN BACK END - FRONT END -->
-         <!-- ENTORNOS - BASES DE DATOS -->
-        <div class="row py-3">
-          <div class="col-md-6">
-            <h4 class="wow fadeInUp">ENTORNOS DESARROLLO</h4>
-            <div class="progress-wrapper wow fadeInUp">
-              <span class="caption">VSCODE</span>
-              <div class="progress">
-                <div class="progress-bar" role="progressbar" style="width: 90%;" aria-valuenow="75" aria-valuemin="0"
-                  aria-valuemax="100">90%</div>
-              </div>
-            </div>
-            <div class="progress-wrapper wow fadeInUp">
-              <span class="caption">PyCharm</span>
-              <div class="progress">
-                <div class="progress-bar" role="progressbar" style="width: 60%;" aria-valuenow="75" aria-valuemin="0"
-                  aria-valuemax="100">60%</div>
-              </div>
-            </div>
-            <div class="progress-wrapper wow fadeInUp">
-              <span class="caption">IntelliJ</span>
-              <div class="progress">
-                <div class="progress-bar" role="progressbar" style="width: 70%;" aria-valuenow="75" aria-valuemin="0"
-                  aria-valuemax="100">70%</div>
-              </div>
-            </div>
-            <div class="progress-wrapper wow fadeInUp">
-              <span class="caption">Eclipse</span>
-              <div class="progress">
-                <div class="progress-bar" role="progressbar" style="width: 80%;" aria-valuenow="75" aria-valuemin="0"
-                  aria-valuemax="100">80%</div>
-              </div>
-            </div>
-            <div class="progress-wrapper wow fadeInUp">
-              <span class="caption">NetBeans</span>
-              <div class="progress">
-                <div class="progress-bar" role="progressbar" style="width: 80%;" aria-valuenow="75" aria-valuemin="0"
-                  aria-valuemax="100">80%</div>
-              </div>
-            </div>
-          </div>
-          <div class="col-md-6">
-            <h4 class="wow fadeInUp">BASES DE DATOS</h4>
-            <div class="progress-wrapper wow fadeInUp">
-              <span class="caption">PostgreSQL</span>
-              <div class="progress">
-                <div class="progress-bar" role="progressbar" style="width: 90%;" aria-valuenow="75" aria-valuemin="0"
-                  aria-valuemax="100">90%</div>
-              </div>
-            </div>
-            <div class="progress-wrapper wow fadeInUp">
-              <span class="caption">MySQL</span>
-              <div class="progress">
-                <div class="progress-bar" role="progressbar" style="width: 80%;" aria-valuenow="75" aria-valuemin="0"
-                  aria-valuemax="100">80%</div>
-              </div>
-            </div>
-            <div class="progress-wrapper wow fadeInUp">
-              <span class="caption">Oracle SQL</span>
-              <div class="progress">
-                <div class="progress-bar" role="progressbar" style="width: 70%;" aria-valuenow="75" aria-valuemin="0"
-                  aria-valuemax="100">70%</div>
-              </div>
-            </div>
-          </div>
-        </div>
-        <!-- FIN ENTORNOS - BASES DE DATOS -->
-        <!-- PROGRAMAS - IDIOMAS -->
-        <div class="row py-3">
-          <div class="col-md-6">
-            <h4 class="wow fadeInUp">PROGRAMAS MANEJADOS</h4>
-            <div class="progress-wrapper wow fadeInUp">
-              <span class="caption">GIT</span>
-              <div class="progress">
-                <div class="progress-bar" role="progressbar" style="width: 80%;" aria-valuenow="75" aria-valuemin="0"
-                  aria-valuemax="100">80%</div>
-              </div>
-            </div>
-            <div class="progress-wrapper wow fadeInUp">
-              <span class="caption">EXCEL</span>
-              <div class="progress">
-                <div class="progress-bar" role="progressbar" style="width: 70%;" aria-valuenow="75" aria-valuemin="0"
-                  aria-valuemax="100">70%</div>
-              </div>
-            </div>
-            <div class="progress-wrapper wow fadeInUp">
-              <span class="caption">WORD</span>
-              <div class="progress">
-                <div class="progress-bar" role="progressbar" style="width: 90%;" aria-valuenow="75" aria-valuemin="0"
-                  aria-valuemax="100">90%</div>
-              </div>
-            </div>
-            <div class="progress-wrapper wow fadeInUp">
-              <span class="caption">POWERPOINT</span>
-              <div class="progress">
-                <div class="progress-bar" role="progressbar" style="width: 80%;" aria-valuenow="75" aria-valuemin="0"
-                  aria-valuemax="100">80%</div>
-              </div>
-            </div>
-            <div class="progress-wrapper wow fadeInUp">
-              <span class="caption">TRELLO</span>
-              <div class="progress">
-                <div class="progress-bar" role="progressbar" style="width: 80%;" aria-valuenow="75" aria-valuemin="0"
-                  aria-valuemax="100">80%</div>
-              </div>
-            </div>
-            <div class="progress-wrapper wow fadeInUp">
-              <span class="caption">Pentaho Data Integration</span>
-              <div class="progress">
-                <div class="progress-bar" role="progressbar" style="width: 40%;" aria-valuenow="75" aria-valuemin="0"
-                  aria-valuemax="100">40%</div>
-              </div>
-            </div>
-          </div>
-          <div class="col-md-6">
-            <h4 class="wow fadeInUp">IDIOMAS</h4>
-            <div class="progress-wrapper wow fadeInUp">
-              <span class="caption">Español</span>
-              <div class="progress">
-                <div class="progress-bar" role="progressbar" style="width: 100%;" aria-valuenow="75" aria-valuemin="0"
-                  aria-valuemax="100">100%</div>
-              </div>
-            </div>
-            <div class="progress-wrapper wow fadeInUp">
-              <span class="caption">Ingles</span>
-              <div class="progress">
-                <div class="progress-bar" role="progressbar" style="width: 40%;" aria-valuenow="75" aria-valuemin="0"
-                  aria-valuemax="100">40%</div>
-              </div>
-            </div>
-          </div>
-        </div>
-        <!-- FIN PROGRAMAS - IDIOMAS -->
-      </div>
-      <!-- Fin Habilidades -->
+          </article>
 
-      <!-- Resumen -->
-      <div class="container pt-5">
-        <div class="row">
-          <div class="col-md-6 wow fadeInRight">
-            <h2 class="fg-dark">Educación</h2>
-            <ul class="timeline mt-4 pr-md-5">
-              <li>
-                <div class="title">2022</div>
-                <div class="details">
-                  <h5>Estudios Universitarios</h5>
-                  <small class="fg-theme">Tecnólogo en Análisis de Sistemas</small>
-                  <p>Instituto Superior Universitario Tecnológico del Azuay, Cuenca</p>
-                  <a href="https://maps.app.goo.gl/R61hArcTVL7XoPJXA" class="icono-enlace"><img
-                      src="assets/img/logo/google_maps.png" alt="Icono"></a>
-                </div>
-              </li>
-              <li>
-                <div class="title">2017</div>
-                <div class="details">
-                  <h5>Estudios Secundaria</h5>
-                  <small class="fg-theme">Ciencias Básicas</small>
-                  <p>Colegio de bachillerato 8 de Noviembre, Piñas</p>
-                  <a href="https://maps.app.goo.gl/L7uuEqDMg7Hd2fqAA" class="icono-enlace"><img
-                      src="assets/img/logo/google_maps.png" alt="Icono"></a>
-                </div>
-              </li>
-              <li>
-                <div class="title">2011</div>
-                <div class="details">
-                  <h5>Estudios Primaria</h5>
-                  <small class="fg-theme">Básica</small>
-                  <p>Jhon Dewey, Portovelo</p>
-                  <a href="https://maps.app.goo.gl/eb5ii1ZNBj9djwyb8" class="icono-enlace"><img
-                      src="assets/img/logo/google_maps.png" alt="Icono"></a>
-                </div>
-              </li>
-              <li>
-                <div class="title">2009</div>
-                <div class="details">
-                  <h5>Estudios Primaria</h5>
-                  <small class="fg-theme">Básica</small>
-                  <p>C.E.I.P Ferrández Cruz, Elche</p>
-                  <a href="https://maps.app.goo.gl/mzMo3ARK9dbU6qh77" class="icono-enlace"><img
-                      src="assets/img/logo/google_maps.png" alt="Icono"></a>
-                </div>
-              </li>
-            </ul>
+          <article class="card project reveal">
+            <div class="shot"><img src="assets/img/proyectos/gitwise.jpg" alt="GitWise con el grafo de commits en tema oscuro" loading="lazy" width="1200" height="707"></div>
+            <div class="body">
+              <h3>GitWise <span class="badge">Escritorio</span></h3>
+              <p>Cliente Git visual, gratuito y open source: grafo de commits, rebase interactivo, resolución de conflictos, worktrees, Git Flow y pull requests de GitHub y GitLab.</p>
+              <ul class="tags"><li class="tag">Electron</li><li class="tag">JavaScript</li><li class="tag">Git</li></ul>
+              <div class="links">
+                <a class="btn btn-sm" href="https://github.com/Vini-cio/GitWise"><svg class="icon"><use href="#i-github"/></svg> Código</a>
+                <a class="btn btn-sm" href="https://github.com/Vini-cio/GitWise/releases/latest"><svg class="icon"><use href="#i-download"/></svg> Descargar</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card project reveal">
+            <div class="shot"><img src="assets/img/proyectos/turnio.jpg" alt="Página de inicio de Turnio" loading="lazy" width="1200" height="814"></div>
+            <div class="body">
+              <h3>Turnio <span class="badge">Demo en vivo</span></h3>
+              <p>Reservas de citas: el cliente elige un hueco libre y el profesional gestiona su agenda desde un panel. Las reglas de negocio viven en la base de datos (RLS y triggers) y se prueban en CI. Construida con un equipo de agentes de Claude Code.</p>
+              <ul class="tags"><li class="tag">Next.js</li><li class="tag">Supabase</li><li class="tag">PostgreSQL</li><li class="tag">Tailwind</li></ul>
+              <div class="links">
+                <a class="btn btn-sm btn-primary" href="https://turnio-reservas.vercel.app"><svg class="icon"><use href="#i-play"/></svg> Probar demo</a>
+                <a class="btn btn-sm" href="https://github.com/Vini-cio/turnio-reservas"><svg class="icon"><use href="#i-github"/></svg> Código</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card project reveal">
+            <div class="shot"><img src="assets/img/proyectos/microservices-springboot.jpg" alt="Pedido creado a través del gateway de la tienda con microservicios" loading="lazy" width="1200" height="1188"></div>
+            <div class="body">
+              <h3>microservices-springboot <span class="badge">Java</span></h3>
+              <p>Tienda con microservicios en Spring Boot 4 y Spring Cloud: Eureka, Gateway, balanceo de carga, circuit breaker con Resilience4j, PostgreSQL y Docker Compose.</p>
+              <ul class="tags"><li class="tag">Java</li><li class="tag">Spring Boot</li><li class="tag">Spring Cloud</li><li class="tag">Docker</li></ul>
+              <div class="links">
+                <a class="btn btn-sm" href="https://github.com/Vini-cio/microservices-springboot"><svg class="icon"><use href="#i-github"/></svg> Código</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <h3 class="subhead reveal">Juegos y experimentos web</h3>
+        <div class="mini-projects">
+          <article class="card mini reveal">
+            <img src="assets/img/proyectos/jamesdrive.jpg" alt="Partida de James Drive" loading="lazy" width="900" height="573">
+            <div class="body">
+              <h4>James Drive</h4>
+              <p>Juego de conducción en canvas: lleva a James 187 km hasta casa esquivando tráfico, obras y aceite.</p>
+              <div class="links"><a href="https://vini-cio.github.io/JamesDrive/">Jugar</a><a href="https://github.com/Vini-cio/JamesDrive">Código</a></div>
+            </div>
+          </article>
+          <article class="card mini reveal">
+            <img src="assets/img/proyectos/invasores.jpg" alt="Partida de Invasores Espaciales" loading="lazy" width="900" height="965">
+            <div class="body">
+              <h4>Invasores Espaciales</h4>
+              <p>Juego de naves espaciales hecho con HTML, CSS y JavaScript.</p>
+              <div class="links"><a href="https://vini-cio.github.io/InvasoresEspaciales/">Jugar</a><a href="https://github.com/Vini-cio/InvasoresEspaciales">Código</a></div>
+            </div>
+          </article>
+          <article class="card mini reveal">
+            <img src="assets/img/proyectos/relojcanvas.jpg" alt="Reloj analógico dibujado en canvas" loading="lazy" width="900" height="595">
+            <div class="body">
+              <h4>Reloj Canvas</h4>
+              <p>Reloj analógico en canvas con relojes mundiales, cronómetro y temporizador.</p>
+              <div class="links"><a href="https://vini-cio.github.io/RelojCanvas/">Ver demo</a><a href="https://github.com/Vini-cio/RelojCanvas">Código</a></div>
+            </div>
+          </article>
+          <article class="card mini reveal">
+            <img src="assets/img/proyectos/animationscss.jpg" alt="Galería de animaciones CSS" loading="lazy" width="900" height="572">
+            <div class="body">
+              <h4>Animaciones CSS</h4>
+              <p>Galería de animaciones en HTML y CSS listas para reutilizar en otros proyectos.</p>
+              <div class="links"><a href="https://vini-cio.github.io/AnimationsCSS/">Ver demo</a><a href="https://github.com/Vini-cio/AnimationsCSS">Código</a></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experiencia -->
+    <section class="section" id="experiencia">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="kicker">Experiencia</span>
+          <h2>Dónde he trabajado</h2>
+        </div>
+        <ol class="timeline">
+          <li class="job current reveal">
+            <div class="card">
+              <header>
+                <h3>Fundador y desarrollador Odoo · <span class="company">Luanvi Services</span></h3>
+                <time>mar 2019 – actualidad</time>
+              </header>
+              <ul>
+                <li>Diseño y operación de una plataforma Odoo 18 multi-tenant: varias empresas cliente con subdominios y bases de datos independientes sobre Linux, Nginx y PostgreSQL.</li>
+                <li>Administración de servidores en producción: hardening (SSH, Fail2ban, iptables, Cloudflare), backups automáticos con retención y resolución de incidencias de rendimiento y seguridad en PostgreSQL.</li>
+                <li>Nova POS: punto de venta propio para restaurantes con pantalla de cocina en tiempo real (Odoo 18).</li>
+                <li>Gestión del negocio y de clientes: captación, propuestas comerciales, toma de requisitos, formación de usuarios y soporte técnico-funcional.</li>
+              </ul>
+              <ul class="tags"><li class="tag">Odoo 18</li><li class="tag">Linux</li><li class="tag">Nginx</li><li class="tag">PostgreSQL</li></ul>
+            </div>
+          </li>
+          <li class="job reveal">
+            <div class="card">
+              <header>
+                <h3>Consultor técnico-funcional · <span class="company">PentaLab (Karnataka S.A.)</span></h3>
+                <time>may 2025 – oct 2026</time>
+              </header>
+              <ul>
+                <li>Desarrollo de módulos a medida, mantenibles y escalables en Odoo 16, 17 y 18.</li>
+                <li>Desarrollo principal de la localización ecuatoriana en Odoo 18 para nómina, contabilidad y manufactura (incluido el coste estándar de fabricación), adaptada a la normativa laboral y tributaria.</li>
+                <li>Desarrollo y mantenimiento de la localización fiscal y la facturación electrónica ecuatoriana en Odoo 18.</li>
+                <li>Despliegue, mejora y mantenimiento de módulos en Odoo.sh (v18, Enterprise).</li>
+                <li>Diseño del espacio de trabajo del equipo de desarrollo con IA (codificación, revisión de código y soporte) y definición de buenas prácticas para producción y desarrollo.</li>
+              </ul>
+              <ul class="tags"><li class="tag">Odoo 16–18 Enterprise</li><li class="tag">Odoo.sh</li><li class="tag">Localización</li><li class="tag">IA</li></ul>
+            </div>
+          </li>
+          <li class="job reveal">
+            <div class="card">
+              <header>
+                <h3>Consultor técnico · <span class="company">Territorios Inteligentes</span></h3>
+                <time>ago 2024 – may 2025</time>
+              </header>
+              <ul>
+                <li>Desarrollo a medida en Python/Tryton para entidades públicas, con especialización en contabilidad y finanzas.</li>
+                <li>Acompañamiento funcional presencial y remoto a los usuarios de las entidades.</li>
+                <li>Desarrollo en Java 8 y 11 con GWT: microservicios, integraciones, mejora de código y un chatbot con IA para el sistema comercial.</li>
+              </ul>
+              <ul class="tags"><li class="tag">Tryton</li><li class="tag">Python</li><li class="tag">Java</li><li class="tag">GWT</li></ul>
+            </div>
+          </li>
+          <li class="job reveal">
+            <div class="card">
+              <header>
+                <h3>Desarrollador Odoo · <span class="company">OpenAlliance</span></h3>
+                <time>sep 2021 – jul 2024</time>
+              </header>
+              <ul>
+                <li>Módulos Odoo a medida para empresas privadas y centros educativos en las áreas contable, académica y de talento humano.</li>
+                <li>Soporte técnico, formación a usuarios y atención al cliente.</li>
+                <li>Investigación e integración de nuevas tecnologías para mejorar los módulos del sistema.</li>
+              </ul>
+              <ul class="tags"><li class="tag">Odoo 7</li><li class="tag">Python</li><li class="tag">PostgreSQL</li></ul>
+            </div>
+          </li>
+          <li class="job reveal">
+            <div class="card">
+              <header>
+                <h3>Desarrollador Odoo en prácticas · <span class="company">Multics</span></h3>
+                <time>ago 2019 – ene 2021</time>
+              </header>
+              <ul>
+                <li>Módulo en Odoo 7 para integrar las marcaciones de relojes biométricos ZKTeco, con control de atrasos e incumplimiento de jornada.</li>
+                <li>Sistema de inventario, bodega, facturación, trámites e informes en Java y Angular para la Iglesia Católica de San Joaquín.</li>
+              </ul>
+              <ul class="tags"><li class="tag">Odoo 7</li><li class="tag">Java</li><li class="tag">Angular</li></ul>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Habilidades -->
+    <section class="section" id="habilidades">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="kicker">Habilidades</span>
+          <h2>Con qué trabajo</h2>
+        </div>
+        <div class="skills">
+          <div class="card skill reveal">
+            <h3>Odoo</h3>
+            <ul class="tags"><li class="tag">ORM</li><li class="tag">Módulos a medida</li><li class="tag">Migraciones entre versiones</li><li class="tag">OWL</li><li class="tag">QWeb / XML</li><li class="tag">POS</li><li class="tag">Odoo.sh</li><li class="tag">Localización fiscal</li><li class="tag">Facturación electrónica</li></ul>
           </div>
-          <div class="col-md-6 wow fadeInRight" data-wow-delay="200ms">
-            <h2 class="fg-dark">Experiencia</h2>
-            <ul class="timeline mt-4 pr-md-5">
-              <li>
-                <div class="title">2021 - Actual</div>
-                <div class="details">
-                  <h5>Desarrollador</h5>
-                  <small class="fg-theme">OpenAlliance, Cuenca</small>
-                  <p>Desarrollo, personalización e implementación de modulos para las versiones de Odoo 7, 15, 16 y 17
-                  </p>
-                  <a href="https://maps.app.goo.gl/eNuP6nhtQ52PZSKy8" class="icono-enlace"><img
-                      src="assets/img/logo/google_maps.png" alt="Icono"></a>
-                </div>
-              </li>
-              <li>
-                <div class="title">2021</div>
-                <div class="details">
-                  <h5>Practicante</h5>
-                  <small class="fg-theme">Iglesia Católica de San Joaquín, Cuenca</small>
-                  <p>Desarrollo e implementación de sistema modular en Angular, para gestión de inventarios, bodega,
-                    facturación y tramitología.</p>
-                  <a href="https://maps.app.goo.gl/7rCJBbxRx69Nb6i58" class="icono-enlace"><img
-                      src="assets/img/logo/google_maps.png" alt="Icono"></a>
-                </div>
-              </li>
-              <li>
-                <div class="title">2020 - 2021</div>
-                <div class="details">
-                  <h5>Practicamente</h5>
-                  <small class="fg-theme">Multics, Cuenca</small>
-                  <p>Desarrollo, personalización e implementación de modulo gestión de asistencias con integración de
-                    dispositivos biometricos(ZKTeco) en la version de Odoo 7</p>
-                  <a href="https://maps.app.goo.gl/eNuP6nhtQ52PZSKy8" class="icono-enlace"><img
-                      src="assets/img/logo/google_maps.png" alt="Icono"></a>
-                </div>
-              </li>
-            </ul>
+          <div class="card skill reveal">
+            <h3>Lenguajes</h3>
+            <ul class="tags"><li class="tag">Python</li><li class="tag">Java 8 / 11</li><li class="tag">GWT</li><li class="tag">JavaScript</li><li class="tag">SQL</li></ul>
+          </div>
+          <div class="card skill reveal">
+            <h3>Bases de datos</h3>
+            <ul class="tags"><li class="tag">PostgreSQL</li><li class="tag">Oracle</li><li class="tag">MySQL</li><li class="tag">DBeaver</li><li class="tag">pgAdmin</li></ul>
+          </div>
+          <div class="card skill reveal">
+            <h3>Infraestructura</h3>
+            <ul class="tags"><li class="tag">Linux</li><li class="tag">Nginx</li><li class="tag">systemd</li><li class="tag">Docker</li><li class="tag">Cloudflare</li><li class="tag">Fail2ban / iptables</li><li class="tag">Backups con pg_dump</li><li class="tag">Websockets</li></ul>
+          </div>
+          <div class="card skill reveal">
+            <h3>IA en el desarrollo</h3>
+            <ul class="tags"><li class="tag">Claude Code</li><li class="tag">Agentes y subagentes</li><li class="tag">Servidores MCP</li><li class="tag">Revisión de código con IA</li></ul>
+          </div>
+          <div class="card skill reveal">
+            <h3>Otros ERP y herramientas</h3>
+            <ul class="tags"><li class="tag">Tryton</li><li class="tag">Git (GitHub, GitLab, Bitbucket)</li><li class="tag">Postman</li><li class="tag">Pentaho Data Integration</li><li class="tag">ClickUp</li><li class="tag">Scrum</li></ul>
           </div>
         </div>
       </div>
-      <!-- Fin Resumen -->
-    </div>
-    <!-- Fin Sobre mi -->
+    </section>
+
+    <!-- Trabajos anteriores -->
+    <section class="section" id="trabajos">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="kicker">Trabajos anteriores</span>
+          <h2>Webs, sistemas y apps</h2>
+          <p>Proyectos para clientes y proyectos propios de mis primeros años. Pulsa una imagen para verla en grande.</p>
+        </div>
+        <div class="filters" role="group" aria-label="Filtrar trabajos">
+          <button type="button" data-filter="*" aria-pressed="true">Todo</button>
+          <button type="button" data-filter="web" aria-pressed="false">Páginas web</button>
+          <button type="button" data-filter="sistema" aria-pressed="false">Sistemas</button>
+          <button type="button" data-filter="app" aria-pressed="false">Apps</button>
+          <button type="button" data-filter="juego" aria-pressed="false">Juegos</button>
+        </div>
+        <ul class="gallery">
+          <li data-cat="sistema"><button type="button" data-full="assets/img/trabajos/nova_2.jpg" data-title="Nova · ERP"><img src="assets/img/trabajos/nova.jpg" alt="Nova ERP" loading="lazy"><span class="caption"><strong>Nova</strong><span>ERP</span></span></button></li>
+          <li data-cat="app"><button type="button" data-full="assets/img/trabajos/miletur_2.jpg" data-title="MileTur · Leyendas de Portovelo"><img src="assets/img/trabajos/miletur.jpg" alt="App MileTur" loading="lazy"><span class="caption"><strong>MileTur</strong><span>App de leyendas de Portovelo</span></span></button></li>
+          <li data-cat="web"><button type="button" data-full="assets/img/trabajos/trainingaltatierra_2.jpg" data-title="Training Altatierra · Cursos"><img src="assets/img/trabajos/trainingaltatierra.jpg" alt="Web de Training Altatierra" loading="lazy"><span class="caption"><strong>Training Altatierra</strong><span>Cursos</span></span></button></li>
+          <li data-cat="web"><button type="button" data-full="assets/img/trabajos/trainingaltatierra_moodle_2.jpg" data-title="Training Altatierra · Moodle"><img src="assets/img/trabajos/trainingaltatierra_moodle.jpg" alt="Moodle de Training Altatierra" loading="lazy"><span class="caption"><strong>Training Altatierra</strong><span>Moodle</span></span></button></li>
+          <li data-cat="web"><button type="button" data-full="assets/img/trabajos/nutrimed_2.jpg" data-title="Nutrimed · Salud"><img src="assets/img/trabajos/nutrimed.jpg" alt="Web de Nutrimed" loading="lazy"><span class="caption"><strong>Nutrimed</strong><span>Salud</span></span></button></li>
+          <li data-cat="web"><button type="button" data-full="assets/img/trabajos/geoparks_2.jpg" data-title="GeoParks · Medio ambiente"><img src="assets/img/trabajos/geoparks.jpg" alt="Web de GeoParks" loading="lazy"><span class="caption"><strong>GeoParks</strong><span>Medio ambiente</span></span></button></li>
+          <li data-cat="web"><button type="button" data-full="assets/img/trabajos/ecova_2.jpg" data-title="Ecova · Agricultura"><img src="assets/img/trabajos/ecova.jpg" alt="Web de Ecova" loading="lazy"><span class="caption"><strong>Ecova</strong><span>Agricultura</span></span></button></li>
+          <li data-cat="web"><button type="button" data-full="assets/img/trabajos/libreria_2.jpg" data-title="Librería · Académico"><img src="assets/img/trabajos/libreria.jpg" alt="Web de una librería" loading="lazy"><span class="caption"><strong>Librería</strong><span>Académico</span></span></button></li>
+          <li data-cat="sistema"><button type="button" data-full="assets/img/trabajos/gestiongastos_2.jpg" data-title="Gestión de gastos · Finanzas"><img src="assets/img/trabajos/gestiongastos.jpg" alt="Sistema de gestión de gastos" loading="lazy"><span class="caption"><strong>Gestión de gastos</strong><span>Finanzas</span></span></button></li>
+          <li data-cat="sistema"><button type="button" data-full="assets/img/trabajos/veterinariahuellitas.jpg" data-title="Huellitas · Veterinaria"><img src="assets/img/trabajos/veterinariahuellitas.jpg" alt="Sistema de la veterinaria Huellitas" loading="lazy"><span class="caption"><strong>Huellitas</strong><span>Veterinaria</span></span></button></li>
+          <li data-cat="sistema"><button type="button" data-full="assets/img/trabajos/tickets.jpg" data-title="Sistema de tickets"><img src="assets/img/trabajos/tickets.jpg" alt="Sistema de tickets" loading="lazy"><span class="caption"><strong>Sistema de tickets</strong><span>Soporte</span></span></button></li>
+          <li data-cat="juego"><button type="button" data-full="assets/img/trabajos/spaceball_2.jpg" data-title="Space Ball · Juego"><img src="assets/img/trabajos/spaceball.jpg" alt="Juego Space Ball" loading="lazy"><span class="caption"><strong>Space Ball</strong><span>Juego</span></span></button></li>
+          <li data-cat="juego"><button type="button" data-full="assets/img/trabajos/superlinea_2.jpg" data-title="Súper Línea · Juego"><img src="assets/img/trabajos/superlinea.jpg" alt="Juego Súper Línea" loading="lazy"><span class="caption"><strong>Súper Línea</strong><span>Juego</span></span></button></li>
+        </ul>
+        <dialog class="lightbox" aria-label="Imagen ampliada">
+          <button class="close" type="button" aria-label="Cerrar">&times;</button>
+          <img alt="">
+          <p></p>
+        </dialog>
+      </div>
+    </section>
 
     <!-- Testimonios -->
-    <div class="vg-page p-0" id="testimonial">
-      <div class="owl-carousel testi-carousel" style="background-image: url(assets/img/photo-2.jpg);">
-        <div class="item">
-          <p>Tuve el placer de trabajar con Antony Pineda en varios proyectos de desarrollo, incluyendo NovaERP y System Pets y algunos sitios Web.
-            Como compañero, pude observar de primera mano sus habilidades y profesionalismo. Antony es extremadamente competente en Python, Java, PHP, JavaScript y
-            en la implementación de buenas prácticas de diseño y desarrollo de software. Gracias a su contribución, pudimos lanzar varios proyectos a tiempo y cumplir satisfactoriamente
-            con las expectativas de nuestros clientes.</p>
-          <span class="iconic">
-            <span class="ti-quote-left"></span>
-          </span>
-          <h4>Luis Siguencia</h4>
-        </div>
-        <div class="item">
-          <p>Conozco a Antony por haber trabajado en equipo y, en base a mi experiencia con él, sé que es el candidato idóneo para el puesto en su empresa, tiene habilidades de liderazgo,
-            trabajo en equipo, iniciativa y creativada. Sus excelentes habilidades de comunicación hacen que se pueda conectar con todo tipo de personas.</p>
-          <span class="iconic">
-            <span class="ti-quote-left"></span>
-          </span>
-          <h4>Ana Arévalo</h4>
-        </div>
-      </div>
-    </div>
-    <!-- Fin Testimonios -->
-
-    <!-- Portfolio -->
-    <div class="vg-page page-portfolio" id="portfolio">
+    <section class="section" id="testimonios">
       <div class="container">
-        <div class="text-center wow fadeInUp">
-          <div class="badge badge-subhead">Portafolio</div>
+        <div class="section-head reveal">
+          <span class="kicker">Testimonios</span>
+          <h2>Lo que dicen de mí</h2>
         </div>
-        <h1 class="text-center fw-normal wow fadeInUp">Mira mi trabajo</h1>
-        <div class="filterable-button py-3 wow fadeInUp" data-toggle="selected">
-          <button class="btn btn-theme-outline selected" data-filter="*">Todo</button>
-          <button class="btn btn-theme-outline" data-filter=".apps">Aplicaciones</button>
-          <button class="btn btn-theme-outline" data-filter=".template">Páginas Web</button>
-          <button class="btn btn-theme-outline" data-filter=".system">Sistemas</button>
-          <button class="btn btn-theme-outline" data-filter=".game">Juegos</button>
-        </div>
-
-        <!-- Gridder -->
-        <div class="gridder my-3">
-          <div class="grid-item apps wow zoomIn">
-            <div class="img-place" data-src="assets/img/work/miletur_2.jpg" data-fancybox
-              data-caption="<h5 class='fg-theme'>MileTur</h5> <p>Viajes, Descubrimiento</p>">
-              <img src="assets/img/work/miletur.jpg" alt="">
-              <div class="img-caption">
-                <h5 class="fg-theme">MileTur</h5>
-                <p>Viajes, Descubrimiento</p>
-              </div>
-            </div>
-          </div>
-          <div class="grid-item template wow zoomIn">
-            <div class="img-place" data-src="assets/img/work/trainingaltatierra_2.png" data-fancybox
-              data-caption="<h5 class='fg-theme'>TrainingAltatierra</h5> <p>Cursos</p>">
-              <img src="assets/img/work/trainingaltatierra.png" alt="">
-              <div class="img-caption">
-                <h5 class="fg-theme">TrainingAltatierra</h5>
-                <p>Cursos</p>
-              </div>
-            </div>
-          </div>
-          <div class="grid-item template wow zoomIn">
-            <div class="img-place" data-src="assets/img/work/trainingaltatierra_moodle_2.png" data-fancybox
-              data-caption="<h5 class='fg-theme'>TrainingAltatierra</h5> <p>Moodle</p>">
-              <img src="assets/img/work/trainingaltatierra_moodle.png" alt="">
-              <div class="img-caption">
-                <h5 class="fg-theme">TrainingAltatierra</h5>
-                <p>Moodle</p>
-              </div>
-            </div>
-          </div>
-          <div class="grid-item template wow zoomIn">
-            <div class="img-place" data-src="assets/img/work/nutrimed_2.png" data-fancybox
-              data-caption="<h5 class='fg-theme'>Nutrimed</h5> <p>Salud</p>">
-              <img src="assets/img/work/nutrimed.png" alt="">
-              <div class="img-caption">
-                <h5 class="fg-theme">Nutrimed</h5>
-                <p>Salud</p>
-              </div>
-            </div>
-          </div>
-          <div class="grid-item template wow zoomIn">
-            <div class="img-place" data-src="assets/img/work/geoparks_2.png" data-fancybox
-              data-caption="<h5 class='fg-theme'>GeoParks</h5> <p>Ambiente</p>">
-              <img src="assets/img/work/geoparks.png" alt="">
-              <div class="img-caption">
-                <h5 class="fg-theme">GeoParks</h5>
-                <p>Ambiente</p>
-              </div>
-            </div>
-          </div>
-          <div class="grid-item system wow zoomIn">
-            <div class="img-place" data-src="assets/img/work/veterinariahuellitas.png" data-fancybox
-              data-caption="<h5 class='fg-theme'>Huellitas</h5> <p>Veterinaria</p>">
-              <img src="assets/img/work/veterinariahuellitas.png" alt="">
-              <div class="img-caption">
-                <h5 class="fg-theme">Huellitas</h5>
-                <p>Veterinaria</p>
-              </div>
-            </div>
-          </div>
-          <div class="grid-item system wow zoomIn">
-            <div class="img-place" data-src="assets/img/work/tickets.png" data-fancybox
-              data-caption="<h5 class='fg-theme'>Sistema Tickets</h5> <p>Tickets</p>">
-              <img src="assets/img/work/tickets.png" alt="">
-              <div class="img-caption">
-                <h5 class="fg-theme">Sistema Tickets</h5>
-                <p>Tickets</p>
-              </div>
-            </div>
-          </div>
-          <div class="grid-item system wow zoomIn">
-            <div class="img-place" data-src="assets/img/work/gestiongastos_2.png" data-fancybox
-              data-caption="<h5 class='fg-theme'>Gestión Gastos</h5> <p>Finanzas</p>">
-              <img src="assets/img/work/gestiongastos.png" alt="">
-              <div class="img-caption">
-                <h5 class="fg-theme">Gestión Gastos</h5>
-                <p>Finanzas</p>
-              </div>
-            </div>
-          </div>
-          <div class="grid-item template wow zoomIn">
-            <div class="img-place" data-src="assets/img/work/ecova_2.png" data-fancybox
-              data-caption="<h5 class='fg-theme'>Ecova</h5> <p>Agricultura</p>">
-              <img src="assets/img/work/ecova.png" alt="">
-              <div class="img-caption">
-                <h5 class="fg-theme">Ecova</h5>
-                <p>Agricultura</p>
-              </div>
-            </div>
-          </div>
-          <div class="grid-item template wow zoomIn">
-            <div class="img-place" data-src="assets/img/work/libreria_2.png" data-fancybox
-              data-caption="<h5 class='fg-theme'>Libreria</h5> <p>Académico</p>">
-              <img src="assets/img/work/libreria.png" alt="">
-              <div class="img-caption">
-                <h5 class="fg-theme">Libreria</h5>
-                <p>Académico</p>
-              </div>
-            </div>
-          </div>
-          <div class="grid-item game wow zoomIn">
-            <div class="img-place" data-src="assets/img/work/invasores_2.png" data-fancybox
-              data-caption="<h5 class='fg-theme'>Libreria</h5> <p>Juego</p>">
-              <img src="assets/img/work/invasores.png" alt="">
-              <div class="img-caption">
-                <h5 class="fg-theme">Invasores</h5>
-                <p>Juego</p>
-              </div>
-            </div>
-          </div>
-          <div class="grid-item game wow zoomIn">
-            <div class="img-place" data-src="assets/img/work/jamesdrive_2.png" data-fancybox
-              data-caption="<h5 class='fg-theme'>James Drive</h5> <p>Juego</p>">
-              <img src="assets/img/work/jamesdrive.png" alt="">
-              <div class="img-caption">
-                <h5 class="fg-theme">James Drive</h5>
-                <p>Juego</p>
-              </div>
-            </div>
-          </div>
-          <div class="grid-item game wow zoomIn">
-            <div class="img-place" data-src="assets/img/work/spaceball_2.png" data-fancybox
-              data-caption="<h5 class='fg-theme'>Space Ball</h5> <p>Juego</p>">
-              <img src="assets/img/work/spaceball.png" alt="">
-              <div class="img-caption">
-                <h5 class="fg-theme">Space Ball</h5>
-                <p>Juego</p>
-              </div>
-            </div>
-          </div>
-          <div class="grid-item game wow zoomIn">
-            <div class="img-place" data-src="assets/img/work/superlinea_2.png" data-fancybox
-              data-caption="<h5 class='fg-theme'>Super Linea</h5> <p>Juego</p>">
-              <img src="assets/img/work/superlinea.png" alt="">
-              <div class="img-caption">
-                <h5 class="fg-theme">Super Linea</h5>
-                <p>Juego</p>
-              </div>
-            </div>
-          </div>
-          <div class="grid-item system wow zoomIn">
-            <div class="img-place" data-src="assets/img/work/nova_2.png" data-fancybox
-              data-caption="<h5 class='fg-theme'>Nova</h5> <p>ERP</p>">
-              <img src="assets/img/work/nova.png" alt="">
-              <div class="img-caption">
-                <h5 class="fg-theme">Nova</h5>
-                <p>ERP</p>
-              </div>
-            </div>
-          </div>
-        </div>
-        <!-- Fin Gridder -->
-        <div class="text-center wow fadeInUp">
-          <a href="https://github.com/Vini-cio" class="btn btn-theme">Ver más</a>
+        <div class="quotes">
+          <figure class="card quote reveal">
+            <blockquote>
+              Tuve el placer de trabajar con Antony Pineda en varios proyectos de desarrollo, incluyendo NovaERP, System Pets y algunos sitios web.
+              Como compañero, pude observar de primera mano sus habilidades y profesionalismo. Antony es extremadamente competente en Python, Java, PHP y JavaScript,
+              y en la implementación de buenas prácticas de diseño y desarrollo de software. Gracias a su contribución, pudimos lanzar varios proyectos a tiempo
+              y cumplir con las expectativas de nuestros clientes.
+            </blockquote>
+            <figcaption><img src="assets/img/luis-siguencia.jpg" alt="" width="48" height="48" loading="lazy"><div><strong>Luis Siguencia</strong><span>Compañero de desarrollo</span></div></figcaption>
+          </figure>
+          <figure class="card quote reveal">
+            <blockquote>
+              Conozco a Antony por haber trabajado en equipo y, en base a mi experiencia con él, sé que es el candidato idóneo para el puesto en su empresa.
+              Tiene habilidades de liderazgo, trabajo en equipo, iniciativa y creatividad. Sus excelentes habilidades de comunicación hacen que se pueda
+              conectar con todo tipo de personas.
+            </blockquote>
+            <figcaption><span class="avatar" aria-hidden="true">AA</span><div><strong>Ana Arévalo</strong><span>Compañera de equipo</span></div></figcaption>
+          </figure>
         </div>
       </div>
-    </div>
-    <!-- Fin Portfolio -->
+    </section>
 
-    <!-- Pie Pagina -->
-    <div class="vg-footer" id="contact">
+    <!-- Contacto -->
+    <section class="section" id="contacto">
       <div class="container">
-        <div class="row">
-          <div class="col-lg-4 py-3">
-            <div class="footer-info">
-              <p>Donde encontrarme</p>
-              <hr class="divider">
-              <ul class="list-unstyled">
-                <li><a href="https://maps.app.goo.gl/RGvprHnT4iunQC6M7">Cuenca, Ecuador 010107</a></li>
-              </ul>
-            </div>
-          </div>
-          <div class="col-md-6 col-lg-3 py-3">
-            <div class="float-lg-right">
-              <p>Sígueme</p>
-              <hr class="divider">
-              <ul class="list-unstyled">
-                <li><a href="https://www.facebook.com/vinicioua">Facebook</a></li>
-                <li><a href="https://www.instagram.com/antony_vinicio/">Instagram</a></li>
-                <li><a href="https://www.linkedin.com/in/antony-vinicio-pineda-apolo-3740031b0/">LinkedIn</a></li>
-              </ul>
-            </div>
-          </div>
-          <div class="col-md-6 col-lg-3 py-3">
-            <div class="float-lg-right">
-              <p>Contactame</p>
-              <hr class="divider">
-              <ul class="list-unstyled">
-                <li><a href="mailto:vini16.av@gmail.com">vini16.av@gmail.com</a></li>
-                <li><a
-                    href="https://api.whatsapp.com/send/?phone=%2B593989564826&text&type=phone_number&app_absent=0">0989564826</a>
-                </li>
-              </ul>
-            </div>
-          </div>
+        <div class="section-head reveal">
+          <span class="kicker">Contacto</span>
+          <h2>Hablemos</h2>
+          <p>¿Necesitas un desarrollador Odoo, una migración o ayuda con tu servidor? Escríbeme por el canal que prefieras.</p>
         </div>
-        <div class="row justify-content-center mt-3">
-          <div class="col-12">
-            <p class="text-center mb-0 mt-4">Copyright &copy;2024. Todos los derechos reservados | <a
-                href="https://github.com/Vini-cio">Antony Pineda</a></p>
-          </div>
+        <div class="contact">
+          <a class="card reveal" href="https://www.linkedin.com/in/antony-pineda-3740031b0/"><svg class="icon"><use href="#i-linkedin"/></svg><strong>LinkedIn</strong><span>Antony Pineda</span></a>
+          <a class="card reveal" href="mailto:vini16.av@gmail.com"><svg class="icon"><use href="#i-mail"/></svg><strong>Correo</strong><span>vini16.av@gmail.com</span></a>
+          <a class="card reveal" href="https://wa.me/34611580351"><svg class="icon"><use href="#i-whatsapp"/></svg><strong>WhatsApp</strong><span>+34 611 58 03 51</span></a>
+          <a class="card reveal" href="https://github.com/Vini-cio"><svg class="icon"><use href="#i-github"/></svg><strong>GitHub</strong><span>github.com/Vini-cio</span></a>
         </div>
       </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <span>© <span data-year>2026</span> Antony Pineda</span>
+      <span>Hecho a mano con HTML, CSS y JavaScript · <a href="https://github.com/Vini-cio/Vini-cio">código de esta web</a></span>
     </div>
-    <!-- Fin Pie Pagina -->
-  </div>
-  <!-- Fin Main Wrapper -->
+  </footer>
 
-  <script src="assets/js/jquery-3.5.1.min.js"></script>
-  <script src="assets/js/bootstrap.bundle.min.js"></script>
-  <script src="assets/vendor/owl-carousel/owl.carousel.min.js"></script>
-  <script src="assets/vendor/perfect-scrollbar/js/perfect-scrollbar.js"></script>
-  <script src="assets/vendor/isotope/isotope.pkgd.min.js"></script>
-  <script src="assets/vendor/nice-select/js/jquery.nice-select.min.js"></script>
-  <script src="assets/vendor/fancybox/js/jquery.fancybox.min.js"></script>
-  <script src="assets/vendor/wow/wow.min.js"></script>
-  <script src="assets/vendor/animateNumber/jquery.animateNumber.min.js"></script>
-  <script src="assets/vendor/waypoints/jquery.waypoints.min.js"></script>
-  <script src="assets/js/google-maps.js"></script>
-  <script src="assets/js/minibar-virtual.js"></script>
-
+  <script src="assets/js/site.js"></script>
 </body>
-
 </html>
